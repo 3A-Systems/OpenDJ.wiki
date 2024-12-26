@@ -1,4 +1,4 @@
-## <img alt="Logo" src="https://repository-images.githubusercontent.com/829452005/1ae01f5f-ff5d-498d-ae4e-ab8d51f6cf42" width="500" />
+## <img alt="Logo" src="https://repository-images.githubusercontent.com/829452005/b659e855-3988-4e0a-8f6c-f83aedc9b909" width="500" />
 
 Сервис каталогов LDAP v3.
  
